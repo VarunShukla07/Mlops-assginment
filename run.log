@@ -1,0 +1,22 @@
+2026-06-10 12:26:03 - INFO - ============================================================
+2026-06-10 12:26:03 - INFO - MLOps Batch Job Started
+2026-06-10 12:26:03 - INFO - ============================================================
+2026-06-10 12:26:03 - INFO - Loading config from: config.yaml
+2026-06-10 12:26:03 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-06-10 12:26:03 - INFO - Random seed set to 42
+2026-06-10 12:26:03 - INFO - Loading dataset from: data.csv
+2026-06-10 12:26:03 - INFO - Dataset loaded: 10000 rows, columns: ['timestamp', 'open', 'high', 'low', 'close', 'volume_btc', 'volume_usd']
+2026-06-10 12:26:03 - INFO - Computing rolling mean (window=5)
+2026-06-10 12:26:03 - INFO - Rolling mean computed successfully
+2026-06-10 12:26:03 - INFO - Generating trading signal (close > rolling_mean)
+2026-06-10 12:26:03 - INFO - Signal generated successfully
+2026-06-10 12:26:03 - INFO - ============================================================
+2026-06-10 12:26:03 - INFO - Pipeline Summary:
+2026-06-10 12:26:03 - INFO -   Rows processed: 10000
+2026-06-10 12:26:03 - INFO -   Signal rate: 0.4989
+2026-06-10 12:26:03 - INFO -   Latency: 26 ms
+2026-06-10 12:26:03 - INFO -   Status: success
+2026-06-10 12:26:03 - INFO - ============================================================
+2026-06-10 12:26:03 - INFO - Writing metrics to: metrics.json
+2026-06-10 12:26:03 - INFO - Metrics written successfully
+2026-06-10 12:26:03 - INFO - Job completed successfully

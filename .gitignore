@@ -1,0 +1,14 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+logs/*.log
+dist/
+*.egg-info/
+.DS_Store
+m1.json
+m2.json
+l1.log
+l2.log
